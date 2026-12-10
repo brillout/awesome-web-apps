@@ -40,6 +40,8 @@ To add a Web App:
 
 ### Photo/Image
 
+- [Banana Pro AI](https://bananaproai.app/uncrop) - Browser-based AI photo restoration and editing web app (uncrop, colorizer, scribble & filter removal).
+
 ###### Image Editing
 
  - [Pixlr](https://pixlr.com/) - Pro: Many features.
