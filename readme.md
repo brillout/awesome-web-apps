@@ -131,6 +131,7 @@ To add a Web App:
  - [Circ](https://chrome.google.com/webstore/detail/circ/bebigdkelppomhhjaaianniiifjbgocn) - IRC client. Con: Only for Chrome.
  - [UberConference](https://www.uberconference.com/) - Conference Calls. Pro: Reliable. Con: No video.
  - [Web WeChat](https://web.wechat.com/) - Web based WeChat by Tencent. Con: Requires logging into WeChat on phone and scanning QR code.
+ - [Lokha Connect](https://lokhaconnect.com/) - Free chat, voice and video calls in the browser, plus Android and iPhone apps. Pro: Sign up with an email: No phone number needed. Con: New app: Small user base so far.
 
 <!--- Dissmissed
  - Helm.is - Encrypted Chat by Peter Sunde of the Pirate Bay. Project is abandoned.
