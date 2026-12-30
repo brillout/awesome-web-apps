@@ -45,6 +45,7 @@ To add a Web App:
  - [Pixlr](https://pixlr.com/) - Pro: Many features.
  - [Fotor](http://www.fotor.com/) - Pro: Color manipulation.
  - [Aviary](https://www.aviary.com/) - Con: Few features. Pro: Reliable: Isn't buggy and doesn't crash.
+ - [LobbyClip Photo Layout](https://www.lobbyclip.com/) - Pair two photos and download a PNG. Pro: Free layout export: No signup or payment for the photo-layout PNG. Con: Narrow scope: Two-photo layouts only; the separate AI video generator is paid.
 
 <!--- Dissmissed
  - http://photooutcome.com/ - Alternatives seem to be better.
